@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KareyGallery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Courier+Prime:ital@0;1&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="karey2.css">
+</head>
+<body>
+    <nav>
+        <a href="#" class="nav-logo">
+             <img src="../logo.png" alt="KareyGallery Logo" class="nav-logo-img">KareyGallery</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#artist">Meet the artist</a></li>
+            <li><a href="#artchives">Artchives</a></li>
+            <li><a href= "#commissions">Commission</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Home section -->
+    <section class="home reveal" id="home">
+        <div class="home-text">
+            <p class="home-greeting">Welcome to my digital art gallery!</p>
+            <h1 class="home-name">Hi, It's <br><em>Karey!</em></h1>
+            <p class="home-tag">Digital Artist</p>
+            <p class="home-intro">An aspiring artist with a bunch of drawings and paintings that I made for fun - that I hope brings you a smile as much as my art makes me :)</p>
+            <div class="home-btn">
+                <a href="#gallery" class="btn-primary">Check Gallery →</a>
+                <a href="#artist" class="btn-sec">Meet the Artist</a>
+            </div>
+        </div>
+        <div class="karey-photo-frame">
+            <img src="../KG-image.jpg" alt="Karey" />
+        </div>
+        <p class="scroll-hint">Scroll</p>
+    </section>
+
+    <!-- Border section -->
+    <section class="border">
+        <div class="border-track">
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+            <span class="border-item">Art Commissions Available <span class="border-star">✦</span></span>
+        </div>
+
+        <div class="modal" id="modal">
+            <div class="modal-content">
+                <span class="close-btn" id="closeCommissionModal">&times;</span>
+                <h2>Art Commissions</h2>
+                <p>Interested in commissioning a piece?<br>Feel free to reach out to me on Instagram or email! I take small commissions and <br>would love to work with you :)</p>
+                <div class="artist-socials">
+                    <a href="https://www.instagram.com/kareygallery/" class="social-btn" title="@kareygallery">IG</a>
+                    <a href="https://www.facebook.com/profile.php?id=61572533837994" class="social-btn" title="Karey Gallery">FB</a>
+                    <a href="https://mail.google.com/mail/?view=cm&to=kareygallery@gmail.com" target="_blank" class="social-btn" title="kareygallery@gmail.com">Email</a>
+                </div>
+                    <a href="#commissions" class ="btn-comms">See Art Commissions →</a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Gallery section -->
+    <section class="gallery-section reveal" id="gallery">
+        <div class="section-header">
+            <div>
+                <p class="section-update">Artist Top Picks</p>
+                <h2 class="section-title">The <em>Gallery</em></h2>
+            </div>
+            <a href="#artchives" class="section-link">See Artchives →</a>
+        </div>
+ 
+        <div class="gallery-grid">  
+            <div class="gallery-item">
+                <div class="gallery-art-wrap">
+                    <img src="../art1.jpg" class="gallery-img" alt="">
+                </div>
+                <div class="gallery-info">
+                    <div class="gallery-info-title">Family Portrait</div>
+                    <div class="gallery-info-meta">Digital · 2026</div>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="gallery-art-wrap">
+                    <img src="../art3.jpg" class="gallery-img" alt="">
+                </div>
+                <div class="gallery-info">
+                    <div class="gallery-info-title">We Can't Be Friends</div>
+                    <div class="gallery-info-meta">Digital · 2025</div>
+                </div>
+            </div>
+        
+            <div class="gallery-item">
+                <div class="gallery-art-wrap">
+                    <img src="../art6.jpg" class="gallery-img" alt="">
+                </div>
+                <div class="gallery-info">
+                    <div class="gallery-info-title">Different Versions of the Artist</div>
+                    <div class="gallery-info-meta">Digital · 2024</div>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="gallery-art-wrap">
+                    <img src="../art2.jpg" class="gallery-img" alt="">
+                </div>
+                <div class="gallery-info">
+                    <div class="gallery-info-title">Percabeth</div>
+                    <div class="gallery-info-meta">Digital · 2026</div>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="gallery-art-wrap">
+                    <img src="../art5.jpg" class="gallery-img" alt="">
+                </div>
+                <div class="gallery-info">
+                    <div class="gallery-info-title">From Up on Poppy Hill</div>
+                    <div class="gallery-info-meta">Digital · 2024</div>
+                </div>
+            </div>
+
+            <div class="gallery-item">
+                <div class="gallery-art-wrap">
+                    <img src="../art7.jpg" class="gallery-img" alt="">
+                </div>
+                <div class="gallery-info">
+                    <div class="gallery-info-title">Sebastian & Mia</div>
+                    <div class="gallery-info-meta">Digital · 2024</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artist section -->
+    <section class="artist-section reveal" id="artist">
+        <div class="artist-img-wrap">
+            <div class="artist-img-outer">
+                <img src="../artist.JPG" alt="Karey" />
+            </div>
+            <div class="artist-badge">
+                <span>🎨</span>
+                Digital<br>Artist
+            </div>
+        </div>
+
+        <div>
+            <p class="artist-greeting">Meet the Artist</p>
+            <h2 class="artist-name">Karey</h2>
+            <p class="artist-role">Digital Artist</p>
+            <p class="artist-bio">
+                Hey! I'm Karey — I love making art just for the joy of it. My sketchbook is full of characters, romcom movie scenes, anime, and a few important people in my life. I started to draw ever since elementary and discovered digital drawing in the year 2022.<br><br>
+                I'm mostly self-taught, learning new styles as I go, and I'm always experimenting. In the meantime, I'm just happy to share my art with you, taking small art commisions and sharing them on Instagram. 
+            </p>
+            <div class="artist-tools">
+                <span class="tool-tag">Procreate</span>
+                <span class="tool-tag">Acrylic</span>
+                <span class="tool-tag">Gouache</span>
+            </div>
+            <div class="artist-socials">
+                <a href="https://www.instagram.com/kareygallery/" class="social-btn" title="@kareygallery">IG</a>
+                <a href="https://www.facebook.com/profile.php?id=61572533837994" class="social-btn" title="Karey Gallery">FB</a>
+                <a href="https://mail.google.com/mail/?view=cm&to=kareygallery@gmail.com" target="_blank" class="social-btn" title="kareygallery@gmail.com">Email</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video section -->
+    <section class="video-section reveal" id="video">
+    <div class="section-header">
+        <div>
+            <p class="section-update">See through the process</p>
+            <h2 class="section-title">Live <em>Work</em></h2>
+        </div>
+    </div>
+
+        <div class="video-frame">
+            <video 
+                src="../speedpaint.mp4"
+                autoplay
+                muted
+                loop
+                playsinline
+                poster="../thumbnail.jpg">
+            Your browser does not support the video tag.
+        </video>
+            </div>   
+       
+</section>
+
+    <!-- Artchived section -->
+    <section class="artchives-section reveal" id="artchives">
+        <div class="section-header">
+            <div>
+                <p class="section-update">All Works</p>
+                <h2 class="section-title"><em>Artchives</em></h2>
+            </div>
+        </div>
+
+        <div class="artchives-grid">
+            <div class="archive-card">
+                <img src="../art4.jpg" class="archive-art" alt="Jibaku-shounen Hanako-kun">
+                <div class="archive-info">
+                    <div class="archive-title">Jibaku-shounen Hanako-kun</div>
+                    <div class="archive-year">2025 · Anime</div>
+                </div>
+            </div>
+
+            <div class="archive-card">
+                <img src="../art8.jpg" class="archive-art" alt="Lady and The Tramp">
+                <div class="archive-info">
+                    <div class="archive-title">Lady and The Tramp</div>
+                    <div class="archive-year">2025 · Disney</div>
+                </div>
+            </div>
+
+            <div class="archive-card">
+                <img src="../art9.jpg" class="archive-art" alt="Princess Mia">
+                <div class="archive-info">
+                    <div class="archive-title">Princess Mia</div>
+                    <div class="archive-year">2025 · Character</div>
+                </div>
+            </div>
+
+            <div class="archive-card">
+                <img src="../art11.jpg" class="archive-art" alt="Laufey">
+                <div class="archive-info">
+                    <div class="archive-title">Laufey</div>
+                    <div class="archive-year">2024 · Music</div>
+                </div>
+            </div>
+
+            <div class="archive-card">
+                <img src="../art12.jpg" class="archive-art" alt="They'd be Ben's Partner!?">
+                <div class="archive-info">
+                    <div class="archive-title">They'd be Ben's Partner!?</div>
+                    <div class="archive-year">2024 · RomCom Movie</div>
+                </div>
+            </div>
+
+            <div class="archive-card">
+                <img src="../art13.jpg" class="archive-art" alt="Bruno Mars & Lady Gaga">
+                <div class="archive-info">
+                    <div class="archive-title">Bruno Mars & Lady Gaga</div>
+                    <div class="archive-year">2024 · Music</div>
+                </div>
+            </div>
+
+            <div class="archive-card">
+                <img src="../art14.jpg" class="archive-art" alt="Bankai Hyorinmaru">
+                <div class="archive-info">
+                    <div class="archive-title">Bankai Hyorinmaru</div>
+                    <div class="archive-year">2024 · Anime</div>
+                </div>
+            </div>
+
+            <div class="archive-card">
+                <img src="../art16.jpg" class="archive-art" alt="Ride Your Wave">
+                <div class="archive-info">
+                    <div class="archive-title">Ride Your Wave</div>
+                    <div class="archive-year">2024 · Anime</div>
+                </div>
+            </div>
+
+            <div class="archive-card">
+                <div class="slider-wrapper">
+                    <button class="slider-btn prev" onclick="slide(this,-1)">&#8249;</button>
+                    <button class="slider-btn next" onclick="slide(this,1)">&#8250;</button>
+                    <div class="slides">
+                        <img src="../art17.jpg" class="archive-art" alt="Portrait 1">
+                        <img src="../art18.jpg" class="archive-art" alt="Portrait 2">
+                        <img src="../art19.jpg" class="archive-art" alt="Portrait 3">
+                        <img src="../art20.jpg" class="archive-art" alt="Portrait 4">
+                        <img src="../art21.jpg" class="archive-art" alt="Portrait 5">
+                    </div>
+                </div>
+                <div class="archive-info">
+                    <div class="archive-title">Portrait Practice</div>
+                    <div class="archive-year">2024 · Portrait</div>
+                </div>
+            </div>
+
+            <div class="archive-card">
+                <img src="../art22.jpg" class="archive-art" alt="FT">
+                <div class="archive-info">
+                    <div class="archive-title">Fairy Tail</div>
+                    <div class="archive-year">2024 · Anime</div>
+                </div>
+            </div>
+
+            <div class="archive-card">
+                <div class="slider-wrapper">
+                    <button class="slider-btn prev" onclick="slide(this,-1)">&#8249;</button>
+                    <button class="slider-btn next" onclick="slide(this,1)">&#8250;</button>
+                    <div class="slides">
+                        <img src="../art23.jpg" class="archive-art" alt="Portrait 6">
+                        <img src="../art24.jpg" class="archive-art" alt="Portrait 7">
+                        <img src="../art25.jpg" class="archive-art" alt="Portrait 8">
+                        <img src="../art26.jpg" class="archive-art" alt="Portrait 9">
+                    </div>
+                </div>
+                <div class="archive-info">
+                    <div class="archive-title">Fit Check</div>
+                    <div class="archive-year">2024 · Portrait</div>
+                </div>
+            </div>
+
+            <div class="archive-card">
+                <img src="../art27.jpg" class="archive-art" alt="10 Things I Hate About You">
+                <div class="archive-info">
+                    <div class="archive-title">10 Things I Hate About You</div>
+                    <div class="archive-year">2024 · RomCom Movie</div>
+                </div>
+            </div>
+        </div>       
+    </section>
+
+    <section class="commissions-section reveal" id="commissions">
+
+    <div class="commissions-header">
+        <p class="section-update">Open for Business!</p>
+        <h2 class="section-title">Art <em>Commission</em></h2>
+        <p class="commissions-subtitle">
+            A collection of pieces made for wonderful people!
+            <br>Interested? Reach out on Instagram or email and let's create something together!
+        </p>
+        <div class="commissions-cta">
+            <a href="https://www.instagram.com/kareygallery/" class="btn-primary">DM on Instagram →</a>
+            <a href="https://mail.google.com/mail/?view=cm&to=kareygallery@gmail.com" target="_blank" class="btn-sec">Send an Email</a>
+        </div>
+    </div>
+
+    <div class="carousel-track-wrap">
+        <div class="carousel-track">
+            <img src="../comm9 (3).jpg" alt="Commission 1">
+            <img src="../comm (5).jpg" alt="Commission 2">
+            <img src="../comm (1).jpg" alt="Commission 3">
+            <img src="../comm9 (5).jpg" alt="Commission 4">
+            <img src="../comm (2).jpg" alt="Commission 5">
+            <img src="../comm (3).jpg" alt="Commission 6">
+            <img src="../comm (4).jpg" alt="Commission 7">
+            <img src="../comm (6).jpg" alt="Commission 8">
+            <img src="../comm 8.jpg" alt="Commission 9">
+            <img src="../comm 7.jpg" alt="Commission 10">
+            <img src="../comm9 (2).jpg" alt="Commission 11">
+            <img src="../comm9 (4).jpg" alt="Commission 12">
+            <img src="../comm9 (1).jpg" alt="Commission 13">
+            <img src="../comm9 (6).jpg" alt="Commission 14">
+            <img src="../comm9 (7).jpg" alt="Commission 15">
+            <img src="../comm9 (8).jpg" alt="Commission 16">
+            <img src="../comm9 (3).jpg" alt="Commission 17">
+            <img src="../comm (5).jpg" alt="Commission 18">
+            <img src="../comm (1).jpg" alt="Commission 19">
+            <img src="../comm9 (5).jpg" alt="Commission 20">
+            <img src="../comm (2).jpg" alt="Commission 21">
+            <img src="../comm (3).jpg" alt="Commission 22">
+            <img src="../comm (4).jpg" alt="Commission 23">
+            <img src="../comm (6).jpg" alt="Commission 24">
+            <img src="../comm 8.jpg" alt="Commission 25">
+            <img src="../comm 7.jpg" alt="Commission 26">
+            <img src="../comm9 (2).jpg" alt="Commission 27">
+            <img src="../comm9 (4).jpg" alt="Commission 28">
+            <img src="../comm9 (1).jpg" alt="Commission 29">
+            <img src="../comm9 (6).jpg" alt="Commission 30">
+            <img src="../comm9 (7).jpg" alt="Commission 31">
+            <img src="../comm9 (8).jpg" alt="Commission 32">
+    </div>
+</div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 KareyGallery · All artworks by Karey</p>
+        </div>
+    </footer>
+
+    <script src="karey.js"></script>
+</body>
+</html>
